@@ -117,3 +117,7 @@ English page:
 - The DeepMind data-centre cooling posts describe prediction plus optimisation, not RL. Day 13 says so and uses them as a lesson in reading claims.
 - InstructGPT's numeric β is not given in the paper text that was read, so the `rlhf` widget's β = 0.05 is labelled illustrative. The "NeurIPS 2022/2023" venues for InstructGPT and DPO come from general knowledge, not the arXiv pages.
 - Figure numbering follows the arXiv version used for each crop. If a paper is revised, re-check the numbers.
+
+## License
+
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (`LICENSE`): free to view, share and adapt for non-commercial purposes with attribution; adaptations must use the same license. Commercial use is not permitted. Third-party material (papers, figures, quoted text) keeps its original copyright and license.
